@@ -1,0 +1,28 @@
+GET http://127.0.0.1:8000/locations
+
+###
+
+GET http://127.0.0.1:8000/route?from=1&to=7
+
+###
+
+GET http://127.0.0.1:8000/route?from=1&to=11
+
+###
+
+POST http://127.0.0.1:8000/deliveries
+Content-Type: application/json
+
+{
+  "customer_id": 7,
+  "truck_plate": "WB5678C"
+}
+
+###
+
+PATCH http://127.0.0.1:8000/deliveries/1/status
+Content-Type: application/json
+
+{
+  "status": "arrived"
+}
