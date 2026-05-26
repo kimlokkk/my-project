@@ -469,5 +469,3 @@ For delivery creation, unreachable customers are rejected with HTTP `400`.
 ### Invalid Delivery Status Transition
 
 Only `departed → arrived` is allowed. Any other transition returns HTTP `422`.
-
--
